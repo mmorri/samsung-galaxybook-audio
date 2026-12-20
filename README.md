@@ -23,3 +23,7 @@ systemctl --user restart wireplumber
 sudo samsung-galaxybook-audio-init
 systemctl status samsung-galaxybook-audio.service
 ```
+
+## License
+
+[MIT + NO CLAUDE License (MITNC-1.0)](LICENSE).
